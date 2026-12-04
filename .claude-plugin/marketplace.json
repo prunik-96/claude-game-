@@ -1,0 +1,14 @@
+{
+  "name": "vibe-arcade",
+  "description": "Vibe Arcade: games to play in Claude Code while Claude works.",
+  "owner": {
+    "name": "prunik-96"
+  },
+  "plugins": [
+    {
+      "name": "vibe-arcade",
+      "source": "./",
+      "description": "Five terminal arcade games to play while Claude works: snake, blocks, bricks, mines and merge. Pauses when Claude is done."
+    }
+  ]
+}

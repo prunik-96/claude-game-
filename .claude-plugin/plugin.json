@@ -1,0 +1,36 @@
+{
+  "name": "vibe-arcade",
+  "version": "0.1.0",
+  "description": "Five terminal arcade games to play while Claude works: snake, blocks, bricks, mines and merge. Pauses when Claude is done.",
+  "license": "MIT",
+  "keywords": [
+    "games",
+    "arcade",
+    "snake",
+    "minesweeper",
+    "2048",
+    "breakout",
+    "fun"
+  ],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "pauseWhenDone": {
+      "type": "boolean",
+      "title": "Pause when Claude is done",
+      "description": "Pause the game and tell you when Claude finishes or needs an answer.",
+      "default": true
+    },
+    "autoOpen": {
+      "type": "boolean",
+      "title": "Open the arcade when Claude starts working",
+      "description": "Open the game pane, without taking the keyboard, each time a turn starts.",
+      "default": false
+    }
+  },
+  "author": {
+    "name": "prunik-96",
+    "url": "https://github.com/prunik-96"
+  },
+  "homepage": "https://prunik-96.github.io/claude-game/",
+  "repository": "https://github.com/prunik-96/claude-game"
+}
